@@ -31,13 +31,13 @@ TypeScript, Node.js and modern web technologies.
 
 ## 📌 Featured Projects
 
-### My Portfolio
+### 🌐 My Portfolio
 Personal portfolio showcasing my experience, skills and projects.
 
-### Angular Projects
+### 🅰️ Angular Projects
 Frontend applications built using Angular and TypeScript.
 
-### Node.js Projects
+### 🟢 Node.js Projects
 Backend applications and REST APIs using Node.js and Express.js.
 
 ## 🔗 Connect With Me
@@ -45,3 +45,4 @@ Backend applications and REST APIs using Node.js and Express.js.
 - 💼 [LinkedIn](https://www.linkedin.com/in/prajwalvs)
 - 🌐 [Portfolio](https://prajwal1123.github.io/My-Portfolio/)
 - 💻 [GitHub](https://github.com/prajwal1123)
+- 📸 [Instagram](https://www.instagram.com/prajwalvs_official/)
