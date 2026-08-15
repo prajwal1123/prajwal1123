@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Prajwal Vs 👋
 
-<!--
-**prajwal1123/prajwal1123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Angular | Node.js | TypeScript | JavaScript
 
-Here are some ideas to get you started:
+I'm a Full Stack Developer with 4+ years of experience building
+enterprise web applications, with a strong focus on Angular,
+TypeScript, Node.js and modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+- Angular
+- TypeScript
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+- HTML5
+- CSS3
+- Ionic
+
+## 🚀 Areas of Experience
+
+- Enterprise Web Applications
+- FinTech Applications
+- Angular Frontend Development
+- Node.js Backend Development
+- REST APIs
+- Database Integration
+- Responsive UI Development
+
+## 📌 Featured Projects
+
+### My Portfolio
+Personal portfolio showcasing my experience, skills and projects.
+
+### Angular Projects
+Frontend applications built using Angular and TypeScript.
+
+### Node.js Projects
+Backend applications and REST APIs using Node.js and Express.js.
+
+## 🔗 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/prajwalvs)
+- 🌐 [Portfolio](https://prajwal1123.github.io/My-Portfolio/)
+- 💻 [GitHub](https://github.com/prajwal1123)
